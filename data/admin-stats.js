@@ -1,18 +1,26 @@
 window.PELU_ADMIN_STATS = {
-  "generatedAt": "2026-12-04T20:58:20.988Z",
+  "generatedAt": "2026-12-05T07:59:56.295Z",
   "downloads": {
     "repository": "TobyWu666/pelu-releases",
     "assetName": "PeluMac.dmg",
-    "total": 310,
+    "total": 313,
     "latest": {
-      "tagName": "v1.0.14",
-      "releaseName": "Pelu 1.0.14",
-      "publishedAt": "2026-10-14T05:44:46Z",
+      "tagName": "v1.1.0",
+      "releaseName": "Pelu 1.1.0",
+      "publishedAt": "2026-12-05T04:52:16Z",
       "assetName": "PeluMac.dmg",
-      "downloadCount": 57,
-      "browserDownloadUrl": "https://github.com/TobyWu666/pelu-releases/releases/download/v1.0.14/PeluMac.dmg"
+      "downloadCount": 3,
+      "browserDownloadUrl": "https://github.com/TobyWu666/pelu-releases/releases/download/v1.1.0/PeluMac.dmg"
     },
     "releases": [
+      {
+        "tagName": "v1.1.0",
+        "releaseName": "Pelu 1.1.0",
+        "publishedAt": "2026-12-05T04:52:16Z",
+        "assetName": "PeluMac.dmg",
+        "downloadCount": 3,
+        "browserDownloadUrl": "https://github.com/TobyWu666/pelu-releases/releases/download/v1.1.0/PeluMac.dmg"
+      },
       {
         "tagName": "v1.0.14",
         "releaseName": "Pelu 1.0.14",
@@ -136,70 +144,6 @@ window.PELU_ADMIN_STATS = {
     ],
     "status": "ok",
     "history": [
-      {
-        "generatedAt": "2026-09-12T10:55:26.356Z",
-        "total": 198,
-        "latestTagName": "v1.0.10",
-        "latestDownloadCount": 166,
-        "releaseCount": 11,
-        "releases": [
-          {
-            "tagName": "v1.0.10",
-            "publishedAt": "2026-05-29T08:49:29Z",
-            "downloadCount": 166
-          },
-          {
-            "tagName": "v1.0.9",
-            "publishedAt": "2026-05-29T03:53:33Z",
-            "downloadCount": 9
-          },
-          {
-            "tagName": "v1.0.8",
-            "publishedAt": "2026-05-28T17:08:28Z",
-            "downloadCount": 2
-          },
-          {
-            "tagName": "v1.0.7",
-            "publishedAt": "2026-05-28T14:52:04Z",
-            "downloadCount": 3
-          },
-          {
-            "tagName": "v1.0.6",
-            "publishedAt": "2026-05-24T15:41:17Z",
-            "downloadCount": 3
-          },
-          {
-            "tagName": "v1.0.5",
-            "publishedAt": "2026-05-24T04:49:19Z",
-            "downloadCount": 8
-          },
-          {
-            "tagName": "v1.0.4",
-            "publishedAt": "2026-05-23T17:49:36Z",
-            "downloadCount": 1
-          },
-          {
-            "tagName": "v1.0.3",
-            "publishedAt": "2026-05-23T17:29:19Z",
-            "downloadCount": 1
-          },
-          {
-            "tagName": "v1.0.2",
-            "publishedAt": "2026-05-23T17:10:01Z",
-            "downloadCount": 1
-          },
-          {
-            "tagName": "v1.0.1",
-            "publishedAt": "2026-05-23T17:02:11Z",
-            "downloadCount": 2
-          },
-          {
-            "tagName": "v1.0.0",
-            "publishedAt": "2026-05-23T16:35:23Z",
-            "downloadCount": 2
-          }
-        ]
-      },
       {
         "generatedAt": "2026-09-12T15:36:31.520Z",
         "total": 198,
@@ -16225,6 +16169,75 @@ window.PELU_ADMIN_STATS = {
             "downloadCount": 2
           }
         ]
+      },
+      {
+        "generatedAt": "2026-12-05T07:59:56.295Z",
+        "total": 313,
+        "latestTagName": "v1.1.0",
+        "latestDownloadCount": 3,
+        "releaseCount": 16,
+        "releases": [
+          {
+            "tagName": "v1.1.0",
+            "publishedAt": "2026-12-05T04:52:16Z",
+            "downloadCount": 3
+          },
+          {
+            "tagName": "v1.0.14",
+            "publishedAt": "2026-10-14T05:44:46Z",
+            "downloadCount": 57
+          },
+          {
+            "tagName": "v1.0.13",
+            "publishedAt": "2026-10-12T06:52:36Z",
+            "downloadCount": 6
+          },
+          {
+            "tagName": "v1.0.12",
+            "publishedAt": "2026-10-11T03:30:41Z",
+            "downloadCount": 7
+          },
+          {
+            "tagName": "v1.0.11",
+            "publishedAt": "2026-10-09T04:19:22Z",
+            "downloadCount": 7
+          },
+          {
+            "tagName": "v1.0.10",
+            "publishedAt": "2026-05-29T08:49:29Z",
+            "downloadCount": 188
+          },
+          {
+            "tagName": "v1.0.9",
+            "publishedAt": "2026-05-29T03:53:33Z",
+            "downloadCount": 10
+          },
+          {
+            "tagName": "v1.0.8",
+            "publishedAt": "2026-05-28T17:08:28Z",
+            "downloadCount": 3
+          },
+          {
+            "tagName": "v1.0.7",
+            "publishedAt": "2026-05-28T14:52:04Z",
+            "downloadCount": 5
+          },
+          {
+            "tagName": "v1.0.6",
+            "publishedAt": "2026-05-24T15:41:17Z",
+            "downloadCount": 4
+          },
+          {
+            "tagName": "v1.0.5",
+            "publishedAt": "2026-05-24T04:49:19Z",
+            "downloadCount": 9
+          },
+          {
+            "tagName": "v1.0.4",
+            "publishedAt": "2026-05-23T17:49:36Z",
+            "downloadCount": 3
+          }
+        ]
       }
     ]
   },
@@ -16232,13 +16245,9 @@ window.PELU_ADMIN_STATS = {
     "status": "worker",
     "provider": "pelu-worker",
     "rangeDays": 30,
-    "totalViews": 4,
+    "totalViews": 2,
     "uniqueVisitors": 0,
     "daily": [
-      {
-        "date": "2026-11-05",
-        "totalViews": 2
-      },
       {
         "date": "2026-11-21",
         "totalViews": 1
@@ -16251,11 +16260,7 @@ window.PELU_ADMIN_STATS = {
     "paths": [
       {
         "path": "/",
-        "totalViews": 3
-      },
-      {
-        "path": "/privacy.html",
-        "totalViews": 1
+        "totalViews": 2
       }
     ],
     "note": "Pelu 自家的 Cloudflare Worker 匿名瀏覽統計;只保存日期、路徑與加總次數。"
