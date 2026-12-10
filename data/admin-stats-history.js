@@ -1,69 +1,5 @@
 window.PELU_ADMIN_STATS_HISTORY = [
   {
-    "generatedAt": "2026-09-14T21:53:36.920Z",
-    "total": 199,
-    "latestTagName": "v1.0.10",
-    "latestDownloadCount": 167,
-    "releaseCount": 11,
-    "releases": [
-      {
-        "tagName": "v1.0.10",
-        "publishedAt": "2026-05-29T08:49:29Z",
-        "downloadCount": 167
-      },
-      {
-        "tagName": "v1.0.9",
-        "publishedAt": "2026-05-29T03:53:33Z",
-        "downloadCount": 9
-      },
-      {
-        "tagName": "v1.0.8",
-        "publishedAt": "2026-05-28T17:08:28Z",
-        "downloadCount": 2
-      },
-      {
-        "tagName": "v1.0.7",
-        "publishedAt": "2026-05-28T14:52:04Z",
-        "downloadCount": 3
-      },
-      {
-        "tagName": "v1.0.6",
-        "publishedAt": "2026-05-24T15:41:17Z",
-        "downloadCount": 3
-      },
-      {
-        "tagName": "v1.0.5",
-        "publishedAt": "2026-05-24T04:49:19Z",
-        "downloadCount": 8
-      },
-      {
-        "tagName": "v1.0.4",
-        "publishedAt": "2026-05-23T17:49:36Z",
-        "downloadCount": 1
-      },
-      {
-        "tagName": "v1.0.3",
-        "publishedAt": "2026-05-23T17:29:19Z",
-        "downloadCount": 1
-      },
-      {
-        "tagName": "v1.0.2",
-        "publishedAt": "2026-05-23T17:10:01Z",
-        "downloadCount": 1
-      },
-      {
-        "tagName": "v1.0.1",
-        "publishedAt": "2026-05-23T17:02:11Z",
-        "downloadCount": 2
-      },
-      {
-        "tagName": "v1.0.0",
-        "publishedAt": "2026-05-23T16:35:23Z",
-        "downloadCount": 2
-      }
-    ]
-  },
-  {
     "generatedAt": "2026-09-15T05:01:02.332Z",
     "total": 199,
     "latestTagName": "v1.0.10",
@@ -16076,6 +16012,75 @@ window.PELU_ADMIN_STATS_HISTORY = [
         "tagName": "v2.0.0",
         "publishedAt": "2026-12-09T05:10:04Z",
         "downloadCount": 3
+      },
+      {
+        "tagName": "v1.1.0",
+        "publishedAt": "2026-12-05T04:52:16Z",
+        "downloadCount": 10
+      },
+      {
+        "tagName": "v1.0.14",
+        "publishedAt": "2026-10-14T05:44:46Z",
+        "downloadCount": 57
+      },
+      {
+        "tagName": "v1.0.13",
+        "publishedAt": "2026-10-12T06:52:36Z",
+        "downloadCount": 6
+      },
+      {
+        "tagName": "v1.0.12",
+        "publishedAt": "2026-10-11T03:30:41Z",
+        "downloadCount": 7
+      },
+      {
+        "tagName": "v1.0.11",
+        "publishedAt": "2026-10-09T04:19:22Z",
+        "downloadCount": 7
+      },
+      {
+        "tagName": "v1.0.10",
+        "publishedAt": "2026-05-29T08:49:29Z",
+        "downloadCount": 188
+      },
+      {
+        "tagName": "v1.0.9",
+        "publishedAt": "2026-05-29T03:53:33Z",
+        "downloadCount": 10
+      },
+      {
+        "tagName": "v1.0.8",
+        "publishedAt": "2026-05-28T17:08:28Z",
+        "downloadCount": 3
+      },
+      {
+        "tagName": "v1.0.7",
+        "publishedAt": "2026-05-28T14:52:04Z",
+        "downloadCount": 5
+      },
+      {
+        "tagName": "v1.0.6",
+        "publishedAt": "2026-05-24T15:41:17Z",
+        "downloadCount": 4
+      },
+      {
+        "tagName": "v1.0.5",
+        "publishedAt": "2026-05-24T04:49:19Z",
+        "downloadCount": 9
+      }
+    ]
+  },
+  {
+    "generatedAt": "2026-12-10T23:03:34.381Z",
+    "total": 324,
+    "latestTagName": "v2.0.0",
+    "latestDownloadCount": 4,
+    "releaseCount": 17,
+    "releases": [
+      {
+        "tagName": "v2.0.0",
+        "publishedAt": "2026-12-09T05:10:04Z",
+        "downloadCount": 4
       },
       {
         "tagName": "v1.1.0",
